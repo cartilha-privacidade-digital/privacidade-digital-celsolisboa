@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cartilha educativa do Projeto de Extensão do Curso de Direito (1º Período) da Celso Lisboa — Polo Campo Grande sobre Privacidade e Exposição nas Redes Sociais, LGPD, ECA e Marco Civil da Internet.">
+  <title>Privacidade e Exposição nas Redes Sociais | Celso Lisboa • Direito</title>
+  <!-- Fontes: Plus Jakarta Sans (títulos) e Inter (leitura); fallback para fontes do sistema se offline -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Navegação fixa -->
+  <header class="site-header" id="topo">
+    <!-- Barra de progresso de leitura (atualizada por initReadingProgress em js/app.js) -->
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress-bar" id="reading-progress-bar"></div>
+    </div>
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Início — Privacidade e Exposição nas Redes Sociais">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <rect x="9" y="11" width="6" height="5" rx="1"></rect>
+            <path d="M10 11V9a2 2 0 1 1 4 0v2"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Privacidade Digital</strong>
+          <small>Celso Lisboa • Direito</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="reading-mode-toggle"
+          class="btn-contrast"
+          aria-pressed="false"
+          title="Alternar Modo Leitura e Alto Contraste"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 3v18"></path>
+            <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path>
+          </svg>
+          <span>Modo Leitura / Alto Contraste</span>
+        </button>
+
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="nav-menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#apresentacao">Apresentação</a></li>
+          <li><a href="#marcos-legais">Marcos Legais</a></li>
+          <li><a href="#modulos">Módulos</a></li>
+          <li><a href="#casos">Casos Práticos</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#guia">Guia &amp; Ajuda</a></li>
+          <li><a href="#referencias">Referências &amp; Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero Section -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Projeto de Extensão • Curso de Direito (1º Período) • 2026</p>
+          <h1 id="hero-titulo">Privacidade e Exposição nas Redes Sociais</h1>
+          <p class="hero-subtitle">Segurança digital, direitos e proteção de dados de crianças e adolescentes</p>
+
+          <ul class="legal-pills" aria-label="Legislação principal">
+            <li>LGPD</li>
+            <li>ECA</li>
+            <li>Marco Civil da Internet</li>
+          </ul>
+
+          <p class="hero-institution">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v18"></path>
+              <path d="M5 7h14"></path>
+              <path d="M5 7l-2 6h4l-2-6z"></path>
+              <path d="M19 7l-2 6h4l-2-6z"></path>
+              <path d="M8 21h8"></path>
+            </svg>
+            <span>Celso Lisboa — Polo Campo Grande</span>
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#modulos">Explorar Módulos</a>
+            <a class="btn btn-secondary" href="#casos">Simulador de Casos</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Orientação de uso da cartilha">
+          <div class="hero-card-badge">Guia de Prevenção e Reação</div>
+          <blockquote class="hero-quote">
+            “Leia os exemplos, discuta as situações em família ou na escola e utilize os bilhetes como um guia rápido de prevenção e reação.”
+          </blockquote>
+          <div class="hero-mini-summary">
+            <p class="mini-summary-title">Sumário da Cartilha</p>
+            <ol>
+              <li>Histórico e contexto da privacidade digital</li>
+              <li>Dados pessoais, dados sensíveis e LGPD</li>
+              <li>Proteção de crianças e adolescentes</li>
+              <li>Senhas, perfis e autenticação</li>
+              <li>Fotos, vídeos e consentimento</li>
+              <li>Localização, rotina e exposição</li>
+              <li>Cyberbullying e violência digital</li>
+              <li>Golpes, perfis falsos e mensagens suspeitas</li>
+              <li>Direitos dos titulares e responsabilidades</li>
+              <li>Família, escola e plataformas</li>
+              <li>Casos práticos e respostas</li>
+              <li>Guia de proteção e canais de ajuda</li>
+              <li>Conclusão e referências</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Apresentação e Objetivos -->
+    <section class="section" id="apresentacao" aria-labelledby="apresentacao-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Apresentação e Objetivos</span>
+          <h2 id="apresentacao-titulo">Informação é proteção nas redes sociais</h2>
+        </div>
+
+        <div class="intro-grid">
+          <article class="card intro-lead">
+            <h3>Sobre esta cartilha</h3>
+            <p>
+              Esta cartilha foi elaborada para explicar, de maneira clara e juridicamente fundamentada, como crianças, adolescentes, famílias, escolas e demais usuários podem proteger sua privacidade nas redes sociais. Além de apresentar direitos, o material aborda situações reais e indica medidas preventivas e caminhos para buscar ajuda.
+            </p>
+          </article>
+
+          <article class="card intro-context">
+            <h3>A evolução da proteção digital</h3>
+            <p>
+              O crescimento dos smartphones e das redes sociais ampliou a circulação de fotos, mensagens, dados de localização e informações pessoais. A facilidade de compartilhar conteúdos trouxe benefícios, mas também novos riscos para a intimidade, a imagem e a segurança.
+            </p>
+            <h4>Por que esse assunto importa?</h4>
+            <p>
+              Uma publicação pode ser copiada, encaminhada ou armazenada por terceiros. Mesmo quando um conteúdo é apagado, sua circulação pode continuar. A educação digital ajuda a prevenir danos e fortalecer o respeito aos direitos.
+            </p>
+          </article>
+        </div>
+
+        <div class="pillars-heading">
+          <h3>Nossos 4 Pilares</h3>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </span>
+            <h4>Conscientizar</h4>
+            <p>Reconhecer os riscos de publicar dados, imagens e localização.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </span>
+            <h4>Educar</h4>
+            <p>Incentivar respeito, autonomia e comportamento responsável.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </span>
+            <h4>Prevenir</h4>
+            <p>Orientar sobre golpes, violência digital e uso indevido de informações.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </span>
+            <h4>Informar</h4>
+            <p>Explicar as principais garantias previstas na legislação brasileira.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Linha do Tempo dos Marcos Legais -->
+    <section class="section section-alt" id="marcos-legais" aria-labelledby="marcos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Histórico e Contexto</span>
+          <h2 id="marcos-titulo">Marcos Legais no Brasil</h2>
+          <p class="section-lead">
+            A evolução da legislação brasileira na proteção da dignidade, privacidade e dados pessoais no ambiente digital.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-year">1990</div>
+            <div class="timeline-card">
+              <h3>Estatuto da Criança e do Adolescente (ECA — Lei nº 8.069/1990)</h3>
+              <p>O Estatuto da Criança e do Adolescente já protegia a dignidade, a imagem e a integridade moral.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-year">2014</div>
+            <div class="timeline-card">
+              <h3>Marco Civil da Internet (Lei nº 12.965/2014)</h3>
+              <p>Estabeleceu direitos e deveres no uso da rede.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-card">
+              <h3>Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)</h3>
+              <p>Disciplinou o tratamento de dados pessoais.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-card">
+              <h3>Emenda Constitucional nº 115/2022</h3>
+              <p>Incluiu expressamente a proteção de dados pessoais entre os direitos fundamentais.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-card">
+              <h3>Lei nº 14.811/2024</h3>
+              <p>Tipificou o cyberbullying no Código Penal e estabeleceu medidas de proteção de crianças e adolescentes.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Módulos Temáticos -->
+    <section class="section" id="modulos" aria-labelledby="modulos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Conteúdo Didático</span>
+          <h2 id="modulos-titulo">Módulos Temáticos da Cartilha</h2>
+          <p class="section-lead">
+            Filtre por tema ou expanda cada módulo para consultar as orientações, fundamentações jurídicas e alertas de “O que fazer?”.
+          </p>
+        </div>
+
+        <div class="modules-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar módulos por categoria">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">Todos (8)</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="dados">LGPD &amp; Dados</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="criancas">Crianças &amp; Imagem</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="seguranca">Segurança &amp; Riscos</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="direitos">Direitos &amp; Papéis</button>
+          </div>
+
+          <div class="modules-controls">
+            <span id="modules-count" class="modules-count" aria-live="polite">Exibindo 8 módulos</span>
+            <button type="button" id="toggle-all-modules" class="btn btn-outline btn-sm">Expandir todos</button>
+          </div>
+        </div>
+
+        <div class="modules-list" id="modules-list">
+          <!-- Módulo 1 -->
+          <article class="module-card" data-category="dados">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="true" aria-controls="mod-panel-1" id="mod-btn-1">
+                <span class="module-number">01</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Dados Pessoais, Sensíveis e LGPD</span>
+                  <span class="module-meta">LGPD, arts. 5º, 6º, 11 e 14</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-1" role="region" aria-labelledby="mod-btn-1">
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>O que são dados pessoais?</h4>
+                  <p>São informações relacionadas a uma pessoa natural identificada ou identificável, como nome, telefone, foto, endereço, identificação de perfil e determinados dados de navegação. A combinação de informações aparentemente simples também pode permitir identificar alguém.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Dados pessoais sensíveis</h4>
+                  <p>A LGPD confere proteção específica a dados como saúde, religião, origem racial ou étnica e dados biométricos vinculados a uma pessoa. Seu tratamento exige atenção reforçada.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Princípios da proteção de dados</h4>
+                  <p>Finalidade, necessidade, transparência, segurança e prevenção são princípios importantes: coletar somente o necessário, explicar para que os dados serão usados e protegê-los adequadamente.</p>
+                </div>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Antes de publicar, avalie se a postagem expõe informações que possam colocar alguém em risco. Converse com os responsáveis e reduza o acesso ao conteúdo.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">LGPD, arts. 5º, 6º, 11 e 14</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 2 -->
+          <article class="module-card" data-category="criancas">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-2" id="mod-btn-2">
+                <span class="module-number">02</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Crianças e Adolescentes Online</span>
+                  <span class="module-meta">Proteção integral e melhor interesse</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-2" role="region" aria-labelledby="mod-btn-2" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>Proteção integral e melhor interesse</h4>
+                  <p>Crianças e adolescentes estão em desenvolvimento e têm direito à prioridade absoluta e à proteção integral. A LGPD determina que o tratamento de seus dados pessoais observe o melhor interesse.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Riscos frequentes</h4>
+                  <p>Entre os riscos estão exposição excessiva, contatos abusivos, pedidos de fotos, aliciamento, humilhações públicas, chantagens e divulgação de informações escolares ou familiares.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Diálogo e autonomia</h4>
+                  <p>A proteção deve combinar orientação adequada à idade, respeito à dignidade e escuta das crianças e adolescentes, sem substituir o diálogo apenas por vigilância.</p>
+                </div>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Não envie informações, conte a um adulto de confiança e busque ajuda especializada se houver ameaça.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">Constituição Federal, art. 227</li>
+                    <li class="legal-tag">ECA (Lei nº 8.069/1990)</li>
+                    <li class="legal-tag">LGPD, arts. 5º, 6º, 11 e 14</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 3 -->
+          <article class="module-card" data-category="seguranca">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-3" id="mod-btn-3">
+                <span class="module-number">03</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Senhas, Perfis e Autenticação em Duas Etapas</span>
+                  <span class="module-meta">Senhas exclusivas, privacidade e códigos</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-3" role="region" aria-labelledby="mod-btn-3" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>Senhas e autenticação</h4>
+                  <p>Use senhas longas e exclusivas para cada serviço. Um gerenciador de senhas confiável pode ajudar. Ative a autenticação em duas etapas, preferencialmente por aplicativo autenticador ou outro método seguro.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Privacidade do perfil</h4>
+                  <p>Confira quem pode visualizar publicações, enviar mensagens, marcar fotos ou adicionar você a grupos. Revise os dispositivos conectados e encerre sessões desconhecidas.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Cuidado com códigos</h4>
+                  <p>Códigos de recuperação e de verificação são pessoais. Nem amigos nem supostos funcionários de plataformas devem receber esses códigos por mensagem.</p>
+                </div>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Não forneça o código. Acesse o aplicativo diretamente, altere a senha se necessário e verifique a segurança da conta.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">LGPD, arts. 5º, 6º, 11 e 14</li>
+                    <li class="legal-tag">Princípios de segurança e prevenção</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 4 -->
+          <article class="module-card" data-category="criancas">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-4" id="mod-btn-4">
+                <span class="module-number">04</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Imagem, Voz e Consentimento</span>
+                  <span class="module-meta">ECA Digital e LGPD</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-4" role="region" aria-labelledby="mod-btn-4" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>A imagem também merece proteção</h4>
+                  <p>Fotos, vídeos, áudios e capturas de tela podem revelar identidade e informações íntimas. A publicação de imagens de crianças e adolescentes exige cuidado especial com sua dignidade e segurança.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Consentimento e respeito</h4>
+                  <p>Antes de compartilhar imagens de outras pessoas, avalie a autorização necessária, a finalidade e o contexto. A autorização para uma situação não significa permissão irrestrita para qualquer uso.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Exposição constrangedora</h4>
+                  <p>Montagens ofensivas, divulgação de conversas privadas e postagem de imagens para humilhar alguém podem violar direitos e gerar consequências jurídicas.</p>
+                </div>
+              </div>
+              <div class="module-callout">
+                <strong>Isso não é opinião. É lei!</strong>
+                <p>A imagem e a voz de crianças e adolescentes são dados pessoais sensíveis, protegidos pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e pelo Estatuto da Criança e do Adolescente (ECA / ECA Digital). O uso desses dados exige consentimento específico dos responsáveis.</p>
+              </div>
+              <div class="daily-situation">
+                <strong>Situação do cotidiano:</strong> Um estudante publica em um grupo uma fotografia constrangedora de outro colega.
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Não repasse a imagem. Registre o ocorrido de forma segura, solicite a remoção, denuncie na plataforma e procure a escola e os responsáveis.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">LGPD (Lei nº 13.709/2018)</li>
+                    <li class="legal-tag">ECA (Lei nº 8.069/1990)</li>
+                    <li class="legal-tag">ECA Digital</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 5 -->
+          <article class="module-card" data-category="criancas">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-5" id="mod-btn-5">
+                <span class="module-number">05</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Cyberbullying e Violência Digital</span>
+                  <span class="module-meta">Lei nº 13.185/2015 e Lei nº 14.811/2024</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-5" role="region" aria-labelledby="mod-btn-5" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>O que é cyberbullying?</h4>
+                  <p>É a intimidação sistemática realizada por meio digital, com atos de humilhação, discriminação ou constrangimento, conforme os requisitos previstos em lei. Nem toda discussão isolada configura esse crime, embora também possa ser ofensiva.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Consequências</h4>
+                  <p>A violência digital pode afetar autoestima, saúde emocional, aprendizagem e convivência escolar. Compartilhar conteúdos humilhantes amplia o dano.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Resposta responsável</h4>
+                  <p>Não revide com novas ofensas. Preserve evidências, bloqueie agressores, utilize mecanismos de denúncia e busque acolhimento e proteção.</p>
+                </div>
+              </div>
+              <div class="module-callout">
+                <strong>Violência digital não é brincadeira</strong>
+                <p>A Lei nº 14.811/2024 tipificou o cyberbullying no Código Penal e reforçou a proteção de crianças e adolescentes contra intimidação sistemática em ambiente virtual.</p>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Não revide com novas ofensas nem compartilhe conteúdos humilhantes. Preserve evidências, bloqueie agressores, utilize os mecanismos de denúncia e busque acolhimento com a escola e os responsáveis.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">Lei nº 13.185/2015 — Intimidação Sistemática</li>
+                    <li class="legal-tag">Lei nº 14.811/2024 — Cyberbullying no Código Penal</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 6 -->
+          <article class="module-card" data-category="seguranca">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-6" id="mod-btn-6">
+                <span class="module-number">06</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Localização em Tempo Real e Rotina</span>
+                  <span class="module-meta">Geolocalização, imagens e hábitos</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-6" role="region" aria-labelledby="mod-btn-6" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>O perigo da localização em tempo real</h4>
+                  <p>Publicações com geolocalização, uniforme escolar, horários e trajetos podem revelar hábitos e facilitar abordagens indesejadas.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Informações escondidas nas imagens</h4>
+                  <p>Fotografias podem mostrar placas, fachadas, nomes de ruas, documentos ou outros detalhes que permitam reconhecer lugares e pessoas.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Compartilhe com cautela</h4>
+                  <p>Evite divulgar endereço residencial, horários fixos e locais frequentados por crianças. Revise as permissões de localização dos aplicativos.</p>
+                </div>
+              </div>
+              <div class="daily-situation">
+                <strong>Situação do cotidiano:</strong> Uma postagem mostra a saída diária de uma criança da escola e o horário em que ela fica sozinha.
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Sua localização é particular: evite publicar em tempo real, oculte uniformes, placas e fachadas e revise as permissões de localização dos aplicativos.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">ECA — proteção integral</li>
+                    <li class="legal-tag">Constituição Federal, art. 5º, X</li>
+                    <li class="legal-tag">LGPD — necessidade e prevenção</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 7 -->
+          <article class="module-card" data-category="seguranca">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-7" id="mod-btn-7">
+                <span class="module-number">07</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Golpes, Perfis Falsos e Engenharia Social</span>
+                  <span class="module-meta">Código Penal, art. 171</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-7" role="region" aria-labelledby="mod-btn-7" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>Como reconhecer fraudes</h4>
+                  <p>Desconfie de promessas de prêmios, ofertas irreais, links encurtados desconhecidos, pedidos urgentes de dinheiro e mensagens que exigem segredo.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Perfis que imitam pessoas conhecidas</h4>
+                  <p>Golpistas podem copiar nomes e fotos para pedir transferências, códigos ou dados pessoais. A aparência do perfil não comprova a identidade.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Confirmação independente</h4>
+                  <p>Se receber um pedido suspeito, confirme por outro canal que você já conheça. Evite clicar em links enviados por contatos não verificados.</p>
+                </div>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>Não transfira valores antes de confirmar por ligação ou contato conhecido. Denuncie o perfil falso e avise a pessoa imitada.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">Código Penal, art. 171 (quando presentes os elementos do delito)</li>
+                    <li class="legal-tag">LGPD e Marco Civil, conforme o caso</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 8 -->
+          <article class="module-card" data-category="direitos">
+            <h3 class="module-heading">
+              <button type="button" class="module-trigger" aria-expanded="false" aria-controls="mod-panel-8" id="mod-btn-8">
+                <span class="module-number">08</span>
+                <span class="module-title-wrap">
+                  <span class="module-title">Direitos dos Titulares (ANPD) e Papéis de Família, Escola e Plataformas</span>
+                  <span class="module-meta">Constituição, art. 5º, X e LXXIX • ECA • LGPD • Marco Civil</span>
+                </span>
+                <span class="module-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="module-panel" id="mod-panel-8" role="region" aria-labelledby="mod-btn-8" hidden>
+              <div class="module-grid">
+                <div class="module-subblock">
+                  <h4>Direitos dos titulares</h4>
+                  <p>A LGPD prevê, entre outros, direitos de confirmação de tratamento, acesso, correção e, nas hipóteses legais, eliminação de dados. O exercício desses direitos depende das condições previstas na lei.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Responsabilidade de quem publica</h4>
+                  <p>O uso das redes sociais não afasta o dever de respeitar honra, imagem, intimidade e direitos de terceiros. Não exponha documentos, conversas ou imagens sem justificativa legítima.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Como solicitar providências</h4>
+                  <p>Procure o canal de privacidade da plataforma ou organização, descreva o problema e guarde o protocolo. Em situações cabíveis, busque orientação da ANPD ou de órgãos de defesa de direitos.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Papel da família</h4>
+                  <p>Conversar sobre riscos, respeitar a privacidade dos filhos e estabelecer combinados proporcionais à idade. Orientação contínua tende a ser mais útil do que regras sem explicação.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Papel da escola</h4>
+                  <p>Promover educação digital, acolher relatos de violência e estabelecer critérios claros para divulgação de imagens e uso de grupos escolares.</p>
+                </div>
+                <div class="module-subblock">
+                  <h4>Papel das plataformas</h4>
+                  <p>Oferecer ferramentas de denúncia e controles de privacidade, além de cumprir as obrigações legais aplicáveis ao tratamento de dados e à proteção de usuários.</p>
+                </div>
+              </div>
+              <div class="module-footer">
+                <div class="what-to-do" role="note">
+                  <strong>O que fazer?</strong>
+                  <p>A escola deve orientar a comunidade, revisar práticas de compartilhamento e disponibilizar canais de apoio e correção. Conheça e exerça seus direitos: guarde protocolos e busque a ANPD quando cabível.</p>
+                </div>
+                <div class="legal-tags">
+                  <span class="legal-tags-label">Fundamentação jurídica</span>
+                  <ul aria-label="Fundamentação jurídica">
+                    <li class="legal-tag">Constituição, art. 5º, X e LXXIX</li>
+                    <li class="legal-tag">ECA</li>
+                    <li class="legal-tag">LGPD</li>
+                    <li class="legal-tag">Marco Civil da Internet</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador de Casos Práticos -->
+    <section class="section section-alt" id="casos" aria-labelledby="casos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Simulador Interativo</span>
+          <h2 id="casos-titulo">Simulador de Casos Práticos</h2>
+          <p class="section-lead">
+            Selecione uma situação real da cartilha e revele a conduta legal e preventiva recomendada.
+          </p>
+        </div>
+
+        <div class="simulator-box">
+          <div class="case-tabs" role="tablist" aria-label="Selecionar caso prático">
+            <button type="button" class="case-tab is-active" role="tab" aria-selected="true" aria-controls="case-panel-a" id="case-tab-a">
+              Caso A — Conta invadida
+            </button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" aria-controls="case-panel-b" id="case-tab-b">
+              Caso B — Foto sem autorização
+            </button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" aria-controls="case-panel-c" id="case-tab-c">
+              Caso C — Ameaças em mensagens
+            </button>
+          </div>
+
+          <div class="case-panels">
+            <!-- Caso A -->
+            <article class="case-panel" id="case-panel-a" role="tabpanel" aria-labelledby="case-tab-a">
+              <div class="case-scenario">
+                <span class="case-badge">Caso A • Segurança de Conta</span>
+                <h3>Conta invadida</h3>
+                <p>Alguém acessa uma conta e envia mensagens pedindo dinheiro.</p>
+              </div>
+              <button type="button" class="btn btn-primary reveal-case-btn" aria-expanded="false" aria-controls="case-solution-a">
+                Revelar conduta legal e preventiva
+              </button>
+              <div class="case-solution" id="case-solution-a" aria-live="polite" hidden>
+                <h4>Conduta legal e preventiva recomendada</h4>
+                <p>
+                  A pessoa deve recuperar o acesso pelos canais oficiais, trocar senhas, encerrar sessões e alertar contatos.
+                </p>
+                <ul>
+                  <li>Ative a autenticação em duas etapas por aplicativo autenticador.</li>
+                  <li>Avise conhecidos para que não façam transferências (prevenção contra estelionato — Código Penal, art. 171).</li>
+                  <li>Registre capturas e protocolos de suporte caso haja prejuízo financeiro ou uso indevido de dados.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Caso B -->
+            <article class="case-panel" id="case-panel-b" role="tabpanel" aria-labelledby="case-tab-b" hidden>
+              <div class="case-scenario">
+                <span class="case-badge">Caso B • Proteção de Imagem</span>
+                <h3>Foto sem autorização</h3>
+                <p>Uma imagem íntima ou constrangedora é divulgada.</p>
+              </div>
+              <button type="button" class="btn btn-primary reveal-case-btn" aria-expanded="false" aria-controls="case-solution-b">
+                Revelar conduta legal e preventiva
+              </button>
+              <div class="case-solution" id="case-solution-b" aria-live="polite" hidden>
+                <h4>Conduta legal e preventiva recomendada</h4>
+                <p>
+                  Evite reproduzi-la, preserve apenas os registros necessários de modo seguro e procure ajuda. Em caso de imagens íntimas de menores, não baixe nem redistribua o material.
+                </p>
+                <ul>
+                  <li>Solicite a remoção imediata pelos canais da plataforma e guarde o protocolo.</li>
+                  <li>Procure responsáveis, escola e autoridades competentes para proteção integral (ECA e LGPD).</li>
+                  <li>Não encaminhe nem comente o conteúdo para não ampliar o dano à vítima.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Caso C -->
+            <article class="case-panel" id="case-panel-c" role="tabpanel" aria-labelledby="case-tab-c" hidden>
+              <div class="case-scenario">
+                <span class="case-badge">Caso C • Proteção de Crianças e Adolescentes</span>
+                <h3>Ameaças em mensagens</h3>
+                <p>Uma criança recebe ameaças de um desconhecido.</p>
+              </div>
+              <button type="button" class="btn btn-primary reveal-case-btn" aria-expanded="false" aria-controls="case-solution-c">
+                Revelar conduta legal e preventiva
+              </button>
+              <div class="case-solution" id="case-solution-c" aria-live="polite" hidden>
+                <h4>Conduta legal e preventiva recomendada</h4>
+                <p>
+                  Interrompa o contato, registre os elementos pertinentes sem ampliar a exposição e procure imediatamente um adulto de confiança.
+                </p>
+                <ul>
+                  <li>Não ceda às exigências nem apague as informações de perfil/URL antes de registrar com segurança.</li>
+                  <li>Bloqueie e denuncie a conta agressora na plataforma.</li>
+                  <li>Acione responsáveis, rede de proteção (Disque 100) e, havendo risco atual, ligue para a Polícia (190).</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="simulator-warning" role="alert">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <p>
+              <strong>Alerta importante:</strong> Não ceda às exigências. Busque proteção imediata com responsáveis e autoridades competentes; em risco atual, acione a polícia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Rápido: Você está seguro nas redes? -->
+    <section class="section" id="quiz" aria-labelledby="quiz-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Teste seus Conhecimentos</span>
+          <h2 id="quiz-titulo">Quiz Rápido: Você está seguro nas redes?</h2>
+          <p class="section-lead">
+            Responda a 5 cenários baseados na cartilha e confira ao final sua pontuação e o feedback jurídico de cada situação.
+          </p>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+          <div id="quiz-stage">
+            <div class="quiz-topbar">
+              <div class="quiz-meta">
+                <span class="quiz-step-label" id="quiz-step-label">Pergunta 1 de 5</span>
+                <span class="quiz-topic-badge" id="quiz-topic-badge">Imagem e Consentimento</span>
+              </div>
+              <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="Progresso no quiz"
+                aria-valuemin="1"
+                aria-valuemax="5"
+                aria-valuenow="1"
+                id="quiz-progressbar"
+              >
+                <div class="progress-fill" id="quiz-progress-bar"></div>
+              </div>
+            </div>
+
+            <fieldset class="quiz-fieldset">
+              <legend class="sr-only" id="quiz-question-legend">Pergunta do quiz</legend>
+              <h3 class="quiz-question-title" id="quiz-question-text">Carregando pergunta...</h3>
+              <div class="quiz-options" id="quiz-options" role="radiogroup" aria-labelledby="quiz-question-text"></div>
+            </fieldset>
+
+            <p class="quiz-error" id="quiz-error" role="alert" hidden>
+              Selecione uma alternativa antes de avançar.
+            </p>
+
+            <div class="quiz-actions">
+              <button type="button" class="btn btn-outline" id="quiz-prev-btn" hidden>
+                Voltar
+              </button>
+              <button type="button" class="btn btn-primary" id="quiz-next-btn">
+                Próxima pergunta
+              </button>
+            </div>
+          </div>
+
+          <div id="quiz-result" class="quiz-result" aria-live="polite" hidden>
+            <div class="quiz-score-banner">
+              <span class="quiz-score-badge" id="quiz-score-badge">0 de 5 acertos</span>
+              <h3 id="quiz-score-title">Resultado do Quiz</h3>
+              <p id="quiz-score-message"></p>
+            </div>
+
+            <h4 class="quiz-review-heading">Feedback jurídico por questão</h4>
+            <ol class="quiz-feedback-list" id="quiz-feedback-list"></ol>
+
+            <div class="quiz-result-actions">
+              <button type="button" class="btn btn-primary" id="quiz-restart-btn">
+                Refazer Quiz
+              </button>
+              <a href="#guia" class="btn btn-outline">
+                Ir para o Guia Rápido
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guia Rápido de Proteção & Canais de Ajuda -->
+    <section class="section section-alt" id="guia" aria-labelledby="guia-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Prevenção e Reação</span>
+          <h2 id="guia-titulo">Guia Rápido de Proteção &amp; Canais de Ajuda</h2>
+          <p class="section-lead">
+            Acompanhe sua verificação de segurança digital e acesse rapidamente os canais oficiais de emergência e denúncia.
+          </p>
+        </div>
+
+        <div class="checklist-progress-card">
+          <div class="progress-info">
+            <div>
+              <strong>Progresso do Checklist de Proteção</strong>
+              <span id="checklist-progress-text" aria-live="polite">0 de 12 itens verificados</span>
+            </div>
+            <button type="button" id="reset-checklist" class="btn btn-outline btn-sm">Limpar marcações</button>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Progresso do checklist de proteção" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="checklist-progressbar">
+            <div class="progress-fill" id="checklist-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="checklist-grid">
+          <!-- Antes de publicar -->
+          <article class="checklist-card">
+            <h3>Antes de publicar</h3>
+            <p class="checklist-summary">Verifique se a postagem mostra endereço, escola, documentos, horários ou terceiros sem autorização.</p>
+            <ul class="checklist-items">
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="pub-1">
+                  <span>Conferir se não há endereço, fachada ou nome de rua visível</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="pub-2">
+                  <span>Verificar se uniforme escolar, placa ou documento não aparece na foto</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="pub-3">
+                  <span>Evitar expor horários fixos, trajetos ou localização em tempo real</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="pub-4">
+                  <span>Confirmar autorização de terceiros (e dos responsáveis, se houver menores)</span>
+                </label>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Configure a conta -->
+          <article class="checklist-card">
+            <h3>Configure a conta</h3>
+            <p class="checklist-summary">Use senha exclusiva, autenticação em duas etapas e controles de seguidores, marcações e mensagens.</p>
+            <ul class="checklist-items">
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="cfg-1">
+                  <span>Usar senha longa e exclusiva para cada rede social ou aplicativo</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="cfg-2">
+                  <span>Ativar autenticação em duas etapas (preferencialmente aplicativo autenticador)</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="cfg-3">
+                  <span>Restringir quem pode visualizar posts, marcar fotos, enviar mensagens ou adicionar a grupos</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="cfg-4">
+                  <span>Revisar dispositivos conectados, encerrar sessões desconhecidas e ajustar GPS</span>
+                </label>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Se algo acontecer -->
+          <article class="checklist-card">
+            <h3>Se algo acontecer</h3>
+            <p class="checklist-summary">Não compartilhe conteúdo ofensivo; registre links, datas e informações pertinentes; bloqueie e denuncie.</p>
+            <ul class="checklist-items">
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="act-1">
+                  <span>Não compartilhar nem revidar conteúdo ofensivo ou constrangedor</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="act-2">
+                  <span>Registrar links, datas e informações pertinentes de forma segura</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="act-3">
+                  <span>Bloquear o agressor ou perfil falso e denunciar na própria plataforma</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="guide-check" data-check-id="act-4">
+                  <span>Procurar familiares, profissionais da escola ou órgãos de proteção</span>
+                </label>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Canais de Ajuda -->
+        <div class="help-channels" aria-labelledby="canais-titulo">
+          <div class="help-intro">
+            <h3 id="canais-titulo">Busque Apoio &amp; Denúncia Digital</h3>
+            <p>
+              Converse com familiares ou profissionais da escola. Em violações de direitos de crianças e adolescentes, o Disque 100 e os órgãos da rede de proteção podem orientar. Em emergência, ligue 190. Utilize os canais de denúncia da própria plataforma e, para orientações sobre dados pessoais, consulte a ANPD.
+            </p>
+          </div>
+
+          <div class="help-buttons">
+            <a href="tel:100" class="help-btn help-btn-disque100">
+              <span class="help-btn-tag">Direitos Humanos • Gratuito</span>
+              <strong>Disque 100</strong>
+              <span>Orientação e denúncia em violações de direitos de crianças e adolescentes</span>
+            </a>
+
+            <a href="tel:190" class="help-btn help-btn-policia">
+              <span class="help-btn-tag">Emergência Imediata</span>
+              <strong>Polícia — 190</strong>
+              <span>Acione imediatamente em situações de risco atual ou emergência</span>
+            </a>
+
+            <a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener noreferrer" class="help-btn help-btn-anpd">
+              <span class="help-btn-tag">Proteção de Dados</span>
+              <strong>Portal da ANPD</strong>
+              <span>Autoridade Nacional de Proteção de Dados (www.gov.br/anpd)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="bilhete-cta-banner">
+          <div class="bilhete-cta-text">
+            <h3>Bilhete / Guia Rápido para Famílias e Escolas</h3>
+            <p>
+              Gere uma versão resumida com os canais de emergência (Disque 100, 190 e ANPD) e os passos imediatos para imprimir, salvar em PDF ou compartilhar.
+            </p>
+          </div>
+          <button
+            type="button"
+            id="open-bilhete-btn"
+            class="btn btn-primary"
+            aria-haspopup="dialog"
+            aria-controls="bilhete-modal"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Gerar Bilhete / Guia Rápido</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conclusão, Referências Legais e Créditos Acadêmicos -->
+    <section class="section" id="referencias" aria-labelledby="referencias-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Conclusão e Créditos</span>
+          <h2 id="referencias-titulo">Referências Legais e Créditos Acadêmicos</h2>
+        </div>
+
+        <article class="conclusion-box">
+          <h3>Conclusão</h3>
+          <p>
+            A privacidade nas redes sociais é um direito que precisa ser respeitado por todos. A proteção de crianças e adolescentes exige medidas de prevenção, educação digital, acolhimento de vítimas e atuação responsável de famílias, escolas, empresas e poder público. Conhecer os direitos e adotar práticas seguras permite aproveitar os benefícios da internet com menor exposição a riscos.
+          </p>
+          <blockquote>
+            “Antes de compartilhar, pense: esta publicação respeita minha privacidade e a das outras pessoas? Proteger dados e imagens é também uma forma de cuidar de pessoas.”
+          </blockquote>
+        </article>
+
+        <div class="refs-credits-grid">
+          <!-- Legislação e Fontes Oficiais -->
+          <article class="card refs-card">
+            <h3>Legislação e Fontes Oficiais</h3>
+            <ul class="law-list">
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Constituição da República Federativa do Brasil de 1988, arts. 5º e 227</strong>
+                  <span>Planalto — Texto constitucional</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/leis/l8069.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 8.069/1990 — Estatuto da Criança e do Adolescente</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 12.965/2014 — Marco Civil da Internet</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13185.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 13.185/2015 — Programa de Combate à Intimidação Sistemática</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14811.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 14.811/2024 — Medidas de proteção de crianças e adolescentes</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm" target="_blank" rel="noopener noreferrer">
+                  <strong>BRASIL. Lei nº 13.146/2015 — Lei Brasileira de Inclusão</strong>
+                  <span>Planalto — Legislação oficial</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="official-portals">
+              <a href="https://www4.planalto.gov.br/legislacao" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                Portal da Legislação Federal (planalto.gov.br)
+              </a>
+              <a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                Autoridade Nacional de Proteção de Dados (gov.br/anpd)
+              </a>
+            </div>
+          </article>
+
+          <!-- Créditos Acadêmicos -->
+          <article class="card credits-card">
+            <h3>Créditos Acadêmicos</h3>
+            <div class="institution-box">
+              <p><strong>Instituição de Ensino:</strong> Celso Lisboa — Polo Campo Grande</p>
+              <p><strong>Atividade:</strong> Projeto de Extensão • Curso de Direito — 1º Período (2026)</p>
+              <p><strong>Professoras Orientadoras:</strong> Larissa Lima e Cecília de Almeida</p>
+            </div>
+
+            <h4>Integrantes do Trabalho (11)</h4>
+            <ul class="members-list">
+              <li><span class="member-name">Cláudio Fernando Dias Moreira</span><span class="member-id">26370027</span></li>
+              <li><span class="member-name">Denis Almeida de Sá Dias</span><span class="member-id">26373892</span></li>
+              <li><span class="member-name">Diogo da Silva Marques</span><span class="member-id">26368791</span></li>
+              <li><span class="member-name">Karla Camara Bordallo</span><span class="member-id">26374063</span></li>
+              <li><span class="member-name">Leticia Luana Santos de Oliveira</span><span class="member-id">26374017</span></li>
+              <li><span class="member-name">Lucyno Muguet Serafim</span><span class="member-id">26370473</span></li>
+              <li><span class="member-name">Maria Áurea de A. Barros</span><span class="member-id">26373672</span></li>
+              <li><span class="member-name">Maria Clara da Silva Melo</span><span class="member-id">26371961</span></li>
+              <li><span class="member-name">Rayane Dias da Silva</span><span class="member-id">26372748</span></li>
+              <li><span class="member-name">Yasmin David dos Santos Meschick</span><span class="member-id">26374004</span></li>
+              <li><span class="member-name">José de Miranda Guerra Machado</span><span class="member-id">26370436</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Privacidade e Exposição nas Redes Sociais</strong> • Projeto de Extensão — Curso de Direito (1º Período) • Celso Lisboa — Polo Campo Grande • 2026
+      </p>
+      <a href="#topo" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal: Bilhete / Guia Rápido para Impressão e Compartilhamento -->
+  <div
+    class="modal"
+    id="bilhete-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bilhete-modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-bilhete="true"></div>
+    <div class="modal-dialog">
+      <div class="modal-toolbar">
+        <h2 id="bilhete-modal-title" tabindex="-1">Bilhete / Guia Rápido para Impressão</h2>
+        <button
+          type="button"
+          class="modal-close"
+          id="close-bilhete-x"
+          aria-label="Fechar janela do bilhete"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <article class="bilhete-sheet" id="bilhete-printable">
+          <header class="bilhete-sheet-header">
+            <p class="bilhete-kicker">Projeto de Extensão • Curso de Direito (1º Período) • Celso Lisboa — Polo Campo Grande</p>
+            <h3>Guia Rápido de Prevenção e Reação Digital</h3>
+            <p class="bilhete-intro">
+              Leia em família ou na escola e mantenha este resumo acessível para agir com segurança diante de riscos nas redes sociais.
+            </p>
+          </header>
+
+          <div class="bilhete-grid">
+            <section class="bilhete-block bilhete-block-alert">
+              <h4>Passos Imediatos (Se algo acontecer)</h4>
+              <ol>
+                <li><strong>Não compartilhe nem revide:</strong> não repasse ofensas ou fotos constrangedoras. Em imagens íntimas de menores, <strong>não baixe nem redistribua</strong>.</li>
+                <li><strong>Não ceda às exigências:</strong> diante de ameaças, chantagens ou pedidos urgentes de dinheiro ou códigos, interrompa o contato e <strong>não transfira valores</strong>.</li>
+                <li><strong>Preserve registros com segurança:</strong> anote links, perfis, datas e horários pertinentes sem ampliar a exposição da vítima.</li>
+                <li><strong>Bloqueie, denuncie e peça apoio:</strong> utilize a denúncia da plataforma e procure imediatamente um <strong>adulto de confiança, familiares ou a escola</strong>.</li>
+              </ol>
+            </section>
+
+            <section class="bilhete-block">
+              <h4>Prevenção no Dia a Dia</h4>
+              <ul>
+                <li><strong>Antes de publicar:</strong> verifique se há endereço, fachada, uniforme escolar, documentos, horários ou terceiros sem autorização.</li>
+                <li><strong>Segurança da conta:</strong> use senha exclusiva e longa, ative a autenticação em duas etapas e <strong>nunca envie códigos de verificação</strong>.</li>
+                <li><strong>Base legal:</strong> imagem e voz de crianças e adolescentes são protegidas pela <strong>LGPD</strong> e pelo <strong>ECA</strong>; cyberbullying é crime (<strong>Lei nº 14.811/2024</strong>).</li>
+              </ul>
+            </section>
+          </div>
+
+          <section class="bilhete-emergency" aria-label="Canais de emergência e denúncia">
+            <h4>Resumo de Emergência e Denúncia</h4>
+            <div class="bilhete-emergency-grid">
+              <div class="bilhete-channel">
+                <strong>Disque 100</strong>
+                <span>Direitos Humanos — orientação e denúncia em violações contra crianças e adolescentes (ligação gratuita).</span>
+              </div>
+              <div class="bilhete-channel bilhete-channel-urgent">
+                <strong>Polícia — 190</strong>
+                <span>Acione imediatamente em emergências ou risco atual.</span>
+              </div>
+              <div class="bilhete-channel">
+                <strong>ANPD (gov.br/anpd)</strong>
+                <span>Autoridade Nacional de Proteção de Dados — orientações sobre dados pessoais e privacidade.</span>
+              </div>
+            </div>
+          </section>
+
+          <footer class="bilhete-sheet-footer">
+            <p>
+              “Antes de compartilhar, pense: esta publicação respeita minha privacidade e a das outras pessoas? Proteger dados e imagens é também uma forma de cuidar de pessoas.”
+            </p>
+          </footer>
+        </article>
+      </div>
+
+      <div class="modal-actions">
+        <div class="modal-actions-buttons">
+          <button type="button" class="btn btn-primary" id="print-bilhete-btn">
+            Imprimir / Salvar PDF
+          </button>
+          <button type="button" class="btn btn-outline" id="copy-bilhete-btn">
+            Copiar resumo para compartilhar
+          </button>
+          <button type="button" class="btn btn-outline" id="close-bilhete-btn">
+            Fechar
+          </button>
+        </div>
+        <p class="modal-copy-status" id="bilhete-copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
